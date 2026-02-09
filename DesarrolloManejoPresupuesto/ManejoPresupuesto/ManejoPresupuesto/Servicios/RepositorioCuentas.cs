@@ -39,7 +39,6 @@ namespace ManejoPresupuesto.Servicios
                     WHERE tc.UsuarioId = @UsuarioId
                     ORDER BY tc.Orden", new {usuarioId});
 
-
         }
 
     }

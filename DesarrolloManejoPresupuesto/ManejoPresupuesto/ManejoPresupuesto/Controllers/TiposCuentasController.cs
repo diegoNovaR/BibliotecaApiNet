@@ -24,7 +24,7 @@ namespace ManejoPresupuesto.Controllers
             return View(tiposCuentas);
         }
 
-
+        
         public IActionResult Crear()
         {
 
